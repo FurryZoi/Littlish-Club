@@ -21,7 +21,7 @@ export class FamilyMenu extends BaseSubscreen {
         return "Icons/Expressions/Emoticon/Hearts.png";
     }
 
-    public override onLoad() {
+    protected onLoad() {
         if (InformationSheetSelection === null) {
             logger.error("InformationSheetSelection is null at FamilyMenu loading");
             return;
@@ -89,7 +89,7 @@ export class FamilyMenu extends BaseSubscreen {
         });
     }
 
-    public override onExit() {
+    protected onExit() {
         const newCaregiversList = this.caregiversInputValue;
         if (
             this.oldCaregiversList.join(",") !== newCaregiversList.join(",") &&
@@ -107,10 +107,5 @@ export class FamilyMenu extends BaseSubscreen {
             }
         }
         syncStorage();
-    }
-
-    public exit(): void {
-        super.exit();
-        this.setSubscreen(new MainMenu());
     }
 }

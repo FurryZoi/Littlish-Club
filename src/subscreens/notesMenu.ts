@@ -37,7 +37,7 @@ export class NotesMenu extends BaseSubscreen {
         return `Icons/WinkNone.png`;
     }
 
-    public override onLoad() {
+    protected onLoad() {
         const selection = InformationSheetSelection;
         if (selection === null) return;
 
@@ -121,12 +121,7 @@ export class NotesMenu extends BaseSubscreen {
         });
     }
 
-    public override onExit() {
+    protected onExit() {
         syncStorage();
-    }
-
-    public exit(): void {
-        super.exit();
-        this.setSubscreen(new MainMenu());
     }
 }

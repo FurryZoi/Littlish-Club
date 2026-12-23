@@ -1,5 +1,5 @@
 import { colorsEqual } from "zois-core";
-import { hookFunction, HookPriority } from "zois-core/mod-sdk";
+import { hookFunction, HookPriority } from "zois-core/patching";
 import { modStorage, syncStorage } from "./storage";
 import { logger } from "zois-core/logging";
 

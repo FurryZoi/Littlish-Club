@@ -1,4 +1,3 @@
-import { modStorage, Note, syncStorage } from "@/modules/storage";
 import { BaseSubscreen } from "zois-core/ui";
 import { messagesManager } from "zois-core/messaging";
 import { hasMommy, isRequestedByPlayer } from "@/modules/access";
@@ -9,7 +8,7 @@ export class AddBabyMenu extends BaseSubscreen {
         return "Add baby";
     }
 
-    public override onLoad() {
+    protected onLoad() {
         const container = this.createContainer({
             scroll: "y",
             x: 150,

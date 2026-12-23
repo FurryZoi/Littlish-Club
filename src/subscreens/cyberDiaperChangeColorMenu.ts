@@ -12,7 +12,7 @@ export class CyberDiaperChangeColorMenu extends BaseSubscreen {
     private cyberDiaperSettings: StorageCyberDiaper;
 
     get name() {
-        return "Cyber Diaper > Settings > Change Color";
+        return "Change color";
     }
 
     constructor(cyberDiaperSettings: StorageCyberDiaper) {
@@ -20,7 +20,7 @@ export class CyberDiaperChangeColorMenu extends BaseSubscreen {
         this.cyberDiaperSettings = cyberDiaperSettings;
     }
 
-    public override onRun() {
+    protected onRun() {
         if (this.canvasCharacter) DrawCharacter(this.canvasCharacter, 1200, 250, 0.7, false);
     }
 
@@ -122,6 +122,7 @@ export class CyberDiaperChangeColorMenu extends BaseSubscreen {
 
     public exit(): void {
         super.exit();
+        this.setPreviousSubscreen();
         this.setSubscreen(new CyberDiaperSettingsMenu(this.cyberDiaperSettings));
     }
 }

@@ -21,7 +21,7 @@ export class RulesMenu extends BaseSubscreen {
         return `Icons/Management.png`;
     }
 
-    public override onLoad() {
+    protected onLoad() {
         const rulesMarkingBtn = this.createButton({
             icon: "Icons/Notifications.png",
             width: 90,
@@ -105,12 +105,7 @@ export class RulesMenu extends BaseSubscreen {
         if (scrollTop) this.rulesBlock.scrollBy({ top: scrollTop });
     }
 
-    public override onExit() {
+    protected onExit() {
         scrollTop = null;
-    }
-
-    public exit(): void {
-        super.exit();
-        this.setSubscreen(new MainMenu());
     }
 }

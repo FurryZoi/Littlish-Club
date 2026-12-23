@@ -5,7 +5,7 @@ export class AttributionsMenu extends BaseSubscreen {
         return "Attributions";
     }
 
-    public override onLoad() {
+    protected onLoad() {
         this.createButton({
             text: "Googlefonts",
             x: 200,

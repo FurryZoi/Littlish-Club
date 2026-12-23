@@ -3,14 +3,14 @@ import { MainMenu } from "./mainMenu";
 import { messagesManager } from "zois-core/messaging";
 import { waitFor } from "zois-core";
 import { toastsManager } from "zois-core/toasts";
-import { hookFunction, HookPriority } from "zois-core/mod-sdk";
+import { hookFunction, HookPriority } from "zois-core/patching";
 
 
 export class SummoningRattleMenu extends BaseSubscreen {
     private onlineFriendsList: ServerFriendInfo[] = [];
 
     get name() {
-        return "Summoning Rattle";
+        return "Summoning rattle";
     }
 
     public override async onLoad() {
@@ -117,10 +117,5 @@ export class SummoningRattleMenu extends BaseSubscreen {
             });
             scrollView.append(line);
         });
-    }
-
-    public exit(): void {
-        super.exit();
-        this.setSubscreen(new MainMenu());
     }
 }

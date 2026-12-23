@@ -8,10 +8,10 @@ import { TurnCaregiversAccessRightMessageData } from "@/types/messages";
 
 export class CaregiversPermissionsMenu extends BaseSubscreen {
     get name() {
-        return "Family > Caregivers permissions";
+        return "Caregivers permissions";
     }
 
-    public override onLoad() {
+    protected onLoad() {
         caregiverAccessRightsList.forEach((p, i) => {
             this.createCheckbox({
                 text: p.name,

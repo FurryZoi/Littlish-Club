@@ -19,7 +19,7 @@ import rattleIcon from "@/images/rattle.png";
 import { importAppearance, serverAppearanceBundleToAppearance } from "zois-core/wardrobe";
 import { AttributionsMenu } from "./attributionsMenu";
 import { SummoningRattleMenu } from "./summoningRattleMenu";
-import { findModByName } from "zois-core/mod-sdk";
+import { findModByName } from "zois-core/patching";
 import { StyleModule } from "zois-core/shard-modules";
 import { showChangelogModal } from "zois-core/changelogs";
 
@@ -48,10 +48,10 @@ export class MainMenu extends BaseSubscreen {
     }
 
     get name() {
-        return "";
+        return "Littlish Club";
     }
 
-    public override onRun() {
+    protected onRun() {
         DrawCharacter(this.canvasCharacter, 1500, 350, 0.6, false);
         DrawCircle(1550, 575, 6, 2, this.circleColor);
         DrawCircle(1525, 550, 8, 2, this.circleColor);
@@ -60,7 +60,7 @@ export class MainMenu extends BaseSubscreen {
         if (!MouseIn(1580, 500, 150, 180) && document.body.style.cursor != "") document.body.style.cursor = "";
     }
 
-    public override onLoad() {
+    protected onLoad() {
         const selection = InformationSheetSelection;
         if (selection === null) return;
 
@@ -216,7 +216,11 @@ export class MainMenu extends BaseSubscreen {
         cloudBtn.style.display = "block";
     }
 
-    public override onClick() {
+    public createSubscreenStackBar(): HTMLElement | undefined {
+        return undefined;
+    }
+
+    protected onClick() {
         if (MouseIn(1580, 500, 150, 180)) {
             CharacterSetFacialExpression(this.canvasCharacter, "Blush", "Medium");
             CharacterSetFacialExpression(this.canvasCharacter, "Eyes", "Daydream");
@@ -229,7 +233,7 @@ export class MainMenu extends BaseSubscreen {
         }
     }
 
-    public override async onExit() {
+    protected async onExit() {
         await InformationSheetLoad();
         InformationSheetResize();
     }

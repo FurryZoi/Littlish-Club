@@ -29,11 +29,11 @@ export class WardrobeMenu extends BaseSubscreen {
         if (currentAppearance) this.currentAppearance = currentAppearance;
     }
 
-    public override onRun() {
+    protected onRun() {
         DrawCharacter(this.canvasCharacter, 1000, 100, 0.8, false);
     }
 
-    public override onLoad() {
+    protected onLoad() {
         this.createButton({
             icon: "Icons/Notifications.png",
             width: 90,
@@ -165,10 +165,5 @@ export class WardrobeMenu extends BaseSubscreen {
         this.creatorNameElement.innerHTML = `<b>Creator:</b> ${this.currentAppearance.creator}`;
         if (typeof this.requiredModsElement !== "undefined") this.requiredModsElement.remove();
         this.loadRequiredModsWarning();
-    }
-
-    public exit(): void {
-        super.exit();
-        this.setSubscreen(new MainMenu());
     }
 }

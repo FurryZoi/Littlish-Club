@@ -3,10 +3,10 @@ import rulesMarkingImage from "@/images/rules-marking.png";
 
 export class RulesMarkingMenu extends BaseSubscreen {
     get name() {
-        return "Rules > Marking";
+        return "Marking";
     }
 
-    public override onLoad() {
+    protected onLoad() {
         this.createImage({
             src: rulesMarkingImage,
             x: 350,

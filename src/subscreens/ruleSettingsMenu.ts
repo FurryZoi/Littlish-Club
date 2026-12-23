@@ -30,7 +30,7 @@ export class RuleSettingsMenu extends BaseSubscreen {
     }
 
     get name() {
-        return `Rules > ${this.rule.name}`
+        return `${this.rule.name}`
     }
 
     constructor(rule: Rule, ruleSettings?: StorageRule) {
@@ -50,7 +50,7 @@ export class RuleSettingsMenu extends BaseSubscreen {
         }
     }
 
-    public override onLoad() {
+    protected onLoad() {
         const openIntroBtn = this.createButton({
             icon: "Icons/Notifications.png",
             width: 90,
@@ -403,10 +403,5 @@ export class RuleSettingsMenu extends BaseSubscreen {
             }
         });
         saveChangesBtn.style.fontWeight = "bold";
-    }
-
-    public exit(): void {
-        super.exit();
-        this.setSubscreen(new RulesMenu());
     }
 }

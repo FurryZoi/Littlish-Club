@@ -75,7 +75,7 @@ export class DictMenu extends BaseSubscreen {
         this._onSave = onSave;
     }
 
-    public override onLoad() {
+    protected onLoad() {
         // this.createText({
         //     text: this.screenName,
         //     x: 100,
@@ -155,7 +155,7 @@ export class DictMenu extends BaseSubscreen {
         });
     }
 
-    public override onExit() {
+    protected onExit() {
         this._onExit();
     }
 }

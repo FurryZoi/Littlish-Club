@@ -1,5 +1,5 @@
 import { messagesManager } from "zois-core/messaging";
-import { hookFunction, HookPriority } from "zois-core/mod-sdk";
+import { hookFunction, HookPriority } from "zois-core/patching";
 import { ModStorage, modStorage, PublicModStorage, syncStorage } from "./storage";
 import { extendedABDLItemNames, MOD_NAME } from "@/constants";
 import { getRandomNumber } from "zois-core";

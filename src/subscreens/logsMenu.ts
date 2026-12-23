@@ -144,9 +144,4 @@ export class LogsMenu extends BaseSubscreen {
         btn.style.width = "98%";
         this.scrollView.scrollTo(0, this.scrollView.scrollHeight);
     }
-
-    public exit(): void {
-        super.exit();
-        this.setSubscreen(new MainMenu());
-    }
 }

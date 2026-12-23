@@ -18,7 +18,7 @@ export class GlobalMenu extends BaseSubscreen {
         return `Icons/General.png`;
     }
 
-    public override onLoad() {
+    protected onLoad() {
         if (InformationSheetSelection === null) {
             logger.error("InformationSheetSelection is null at GlobalMenu loading");
             return;
@@ -87,10 +87,5 @@ export class GlobalMenu extends BaseSubscreen {
                 );
             }
         });
-    }
-
-    public exit(): void {
-        super.exit();
-        this.setSubscreen(new MainMenu());
     }
 }

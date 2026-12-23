@@ -29,7 +29,7 @@ export class OneButtonMenu extends BaseSubscreen {
         this._onClick = onClick;
     }
 
-    public override onLoad() {
+    protected onLoad() {
         // this.createText({
         //     text: this.screenName,
         //     x: 100,

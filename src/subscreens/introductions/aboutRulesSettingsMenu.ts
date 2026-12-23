@@ -7,7 +7,7 @@ export class AboutRulesSettingsMenu extends BaseSubscreen {
     private ruleSettings: StorageRule;
 
     get name() {
-        return "Rules > About Settings";
+        return "About rules settings";
     }
 
     constructor(rule: Rule, ruleSettings: StorageRule) {
@@ -16,7 +16,7 @@ export class AboutRulesSettingsMenu extends BaseSubscreen {
         this.ruleSettings = ruleSettings;
     }
 
-    public override onLoad() {
+    protected onLoad() {
         this.createButton({
             text: this.ruleSettings.state ? "State: Enabled" : "State: Disabled",
             x: 150,
@@ -70,6 +70,7 @@ export class AboutRulesSettingsMenu extends BaseSubscreen {
 
     public exit(): void {
         super.exit();
+        this.setPreviousSubscreen();
         this.setSubscreen(new RuleSettingsMenu(this.rule, this.ruleSettings));
     }
 }

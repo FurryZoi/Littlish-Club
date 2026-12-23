@@ -13,14 +13,14 @@ import { logger } from "zois-core/logging";
 
 export class CyberDiaperSettingsMenu extends BaseSubscreen {
     get name() {
-        return "Cyber Diaper > Settings";
+        return "Settings";
     }
 
     constructor(private cyberDiaperSettings?: StorageCyberDiaper) {
         super();
     }
 
-    public override onLoad() {
+    protected onLoad() {
         if (InformationSheetSelection === null) {
             logger.error("InformationSheetSelection is null at CyberDiaperSettingsMenu loading");
             return;
@@ -225,10 +225,5 @@ export class CyberDiaperSettingsMenu extends BaseSubscreen {
             }
         });
         saveChangesBtn.style.fontWeight = "bold";
-    }
-
-    public override exit() {
-        super.exit();
-        this.setSubscreen(new MainMenu());
     }
 }

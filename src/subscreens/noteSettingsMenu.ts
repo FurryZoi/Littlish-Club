@@ -13,7 +13,7 @@ export class NoteSettingsMenu extends BaseSubscreen {
     private key: number;
 
     get name() {
-        return `Notes > #${this.key}`;
+        return `#${this.key}`;
     }
 
     constructor(note: Note, key: number) {
@@ -22,7 +22,7 @@ export class NoteSettingsMenu extends BaseSubscreen {
         this.key = key;
     }
 
-    public override onLoad() {
+    protected onLoad() {
         const text = this.createText({
             text: this.note.text,
             x: 200,
@@ -67,7 +67,7 @@ export class NoteSettingsMenu extends BaseSubscreen {
         });
     }
 
-    public override onExit() {
+    protected onExit() {
         syncStorage();
     }
 }

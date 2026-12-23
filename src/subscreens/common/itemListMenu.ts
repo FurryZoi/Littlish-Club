@@ -38,7 +38,7 @@ export class ItemListMenu extends BaseSubscreen {
         this._onClick = onClick;
     }
 
-    public override onLoad() {
+    protected onLoad() {
         // this.createText({
         //     text: this.screenName,
         //     x: 100,
@@ -77,7 +77,7 @@ export class ItemListMenu extends BaseSubscreen {
         });
     }
 
-    public override onExit() {
+    protected onExit() {
         this._onExit();
     }
 }

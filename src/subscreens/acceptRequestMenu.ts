@@ -7,7 +7,7 @@ export class AcceptRequestMenu extends BaseSubscreen {
         return "Request to become your mommy";
     }
 
-    public override onLoad() {
+    protected onLoad() {
         this.createText({
             text: `${modStorage.requestReciviedFrom!.name} (${modStorage.requestReciviedFrom!.id}) wants to become your mommy :3`,
             x: 200,
@@ -45,7 +45,7 @@ export class AcceptRequestMenu extends BaseSubscreen {
         });
     }
 
-    public override onExit() {
+    protected onExit() {
         syncStorage();
     }
 

@@ -1,4 +1,4 @@
-import { hookFunction, HookPriority } from "zois-core/mod-sdk";
+import { hookFunction, HookPriority } from "zois-core/patching";
 import { MOD_NAME, REPO_URL } from "./constants";
 import styles from "./styles.css";
 import { initStorage, modStorage, syncStorage } from "./modules/storage";
