@@ -1,60 +1,39 @@
-{
-  "generated_at": "2026-11-18T18:43:15.152Z",
-  "contributors": [
-    {
-      "name": "Zoi",
-      "avatar_url": "https://avatars.githubusercontent.com/u/170041826?v=4",
-      "is_owner": true
-    }
-  ],
-  "changes": [
-    {
-      "message": "Update outfits wardrobe: add \"Hooded Onesie with Skirt\" and update \"Hooded Onesie\"",
-      "sha": "72a7b74219e1f59e40ed71547bd6615c55d42e1d",
-      "author": "Zoi",
-      "date": "2026-11-18T18:41:36Z",
-      "tags": [],
-      "commit_url": "https://github.com/FurryZoi/Littlish-Club/commit/72a7b74219e1f59e40ed71547bd6615c55d42e1d"
-    },
-    {
-      "message": "Fix cyber diaper so it no longer triggers rate limits",
-      "sha": "1536fa8b7616d785d3ddbf7149390eb634e103ee",
-      "author": "Zoi",
-      "date": "2026-11-18T18:31:32Z",
-      "tags": ["fix"],
-      "commit_url": "https://github.com/FurryZoi/Littlish-Club/commit/1536fa8b7616d785d3ddbf7149390eb634e103ee"
-    },
-    {
-      "message": "Fix wrong hearts icon url",
-      "sha": "b7d902be2320e4d6f5114cd3d508150cb1af8e7a",
-      "author": "Zoi",
-      "date": "2026-11-18T16:56:01Z",
-      "tags": ["fix"],
-      "commit_url": "https://github.com/FurryZoi/Littlish-Club/commit/b7d902be2320e4d6f5114cd3d508150cb1af8e7a"
-    },
-    {
-      "message": "Properly join room on summon",
-      "sha": "eef414904abf70d2f49b3494d7e0185fcadce116",
-      "author": "Zoi",
-      "date": "2026-11-18T16:42:08Z",
-      "tags": ["fix"],
-      "commit_url": "https://github.com/FurryZoi/Littlish-Club/commit/eef414904abf70d2f49b3494d7e0185fcadce116"
-    },
-    {
-      "message": "Center button in reset settings subscreen",
-      "sha": "34046ad05016b721f93eabe4233118ac87d4bd36",
-      "author": "Zoi",
-      "date": "2026-11-18T16:16:14Z",
-      "tags": ["fix"],
-      "commit_url": "https://github.com/FurryZoi/Littlish-Club/commit/34046ad05016b721f93eabe4233118ac87d4bd36"
-    },
-    {
-      "message": "Update environment and adapt for R134 InformationSheet changes",
-      "sha": "4c184e6e4fafde6079f8f8cb449d8be3b8fae84d",
-      "author": "Zoi",
-      "date": "2026-11-18T16:09:22Z",
-      "tags": ["chore", "fix"],
-      "commit_url": "https://github.com/FurryZoi/Littlish-Club/commit/4c184e6e4fafde6079f8f8cb449d8be3b8fae84d"
-    }
-  ]
-}
+[
+  {
+    "date": "2026-12-23T22:05:58.025Z",
+    "version": "1.2.6",
+    "contributors": [
+      {
+        "name": "Zoi",
+        "avatar_url": "https://avatars.githubusercontent.com/u/170041826?v=4",
+        "is_owner": true
+      }
+    ],
+    "changes": [
+      {
+        "message": "Update core library to v3 and adapt code",
+        "sha": "0b44753e36ffecbd42f29317bcfd2d9547cdfdf8",
+        "author": "Zoi",
+        "date": "2026-12-23T21:40:15Z",
+        "tags": ["chore", "fix"],
+        "commit_url": "https://github.com/FurryZoi/Littlish-Club/commit/0b44753e36ffecbd42f29317bcfd2d9547cdfdf8"
+      },
+      {
+        "message": "Replace html bold tags and fix some elements positioning",
+        "sha": "f10275b79e5e0e396e0ed0d60ebb20d0acb3c6dd",
+        "author": "Zoi",
+        "date": "2026-12-23T22:02:13Z",
+        "tags": ["fix"],
+        "commit_url": "https://github.com/FurryZoi/Littlish-Club/commit/f10275b79e5e0e396e0ed0d60ebb20d0acb3c6dd"
+      },
+      {
+        "message": "Set playful variant for navigation buttons in main subscreen",
+        "sha": "176592c7ea1794e20061722f093e86418ec49783",
+        "author": "Zoi",
+        "date": "2026-12-23T22:03:30Z",
+        "tags": [],
+        "commit_url": "https://github.com/FurryZoi/Littlish-Club/commit/176592c7ea1794e20061722f093e86418ec49783"
+      }
+    ]
+  }
+]
