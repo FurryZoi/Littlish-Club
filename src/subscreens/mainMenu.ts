@@ -184,6 +184,7 @@ export class MainMenu extends BaseSubscreen {
                 width: 600,
                 height: 100,
                 icon: m.icon ?? null,
+                variant: "playful",
                 onClick: () => {
                     const storage = selection.IsPlayer() ? modStorage : selection.LITTLISH_CLUB;
                     if (m.name === "Cyber Diaper" && storage?.cyberDiaper) {
