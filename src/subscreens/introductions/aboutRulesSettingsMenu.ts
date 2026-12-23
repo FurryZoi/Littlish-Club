@@ -42,7 +42,7 @@ export class AboutRulesSettingsMenu extends BaseSubscreen {
         });
 
         this.createText({
-            text: `- Strictness of the rule, if the rule is strict, then <b>only</b> mommy can change its settings.`,
+            text: `- Strictness of the rule, if the rule is strict, then **only** mommy can change its settings.`,
             x: 785,
             y: 365,
             padding: 2,

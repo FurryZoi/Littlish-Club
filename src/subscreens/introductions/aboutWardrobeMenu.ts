@@ -24,22 +24,22 @@ export class AboutWardrobeMenu extends BaseSubscreen {
 
     protected onLoad() {
         this.createText({
-            text: `<b>Littlish Wardrobe</b> is library of cute ABDL-themed outfits. Want to see your outfit there? Join our discord and send the base64 code of the outfit in <a href="${DISCORD_SERVER_LW_OUTFITS_CHANNEL_LINK}" target="_blank">this channel</a> and don't forget to specify your name.`,
-            width: 1000,
-            x: 500,
+            text: `**Littlish Wardrobe** is library of cute ABDL-themed outfits. Want to see your outfit there? Join our discord and send the base64 code of the outfit in "${DISCORD_SERVER_LW_OUTFITS_CHANNEL_LINK}" and don't forget to specify your name.`,
+            width: 1650,
+            x: 200,
             y: 220,
             fontSize: 6,
-        }).style.textAlign = "center";
+        });
 
         this.createText({
-            text: "Outfit can <b>always</b> be renamed, changed and deleted at the request of the author.",
-            width: 1000,
-            x: 500,
+            text: "Outfit can **always** be renamed, changed and deleted at the request of the author.",
+            width: 1650,
+            x: 200,
             y: 650,
             fontSize: 6,
             padding: 2,
             withBackground: true
-        }).style.textAlign = "center";
+        });
     }
 
     public exit(): void {

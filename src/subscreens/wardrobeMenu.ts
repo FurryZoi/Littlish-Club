@@ -48,7 +48,7 @@ export class WardrobeMenu extends BaseSubscreen {
         this.canvasCharacter = CharacterCreate(Player.AssetFamily, CharacterType.NPC, "LC_CanvasCharacter");
 
         this.creatorNameElement = this.createText({
-            text: `<b>Creator:</b> ${this.currentAppearance.creator}`,
+            text: `**Creator:** ${this.currentAppearance.creator}`,
             x: 1400,
             y: 225,
             width: 425
@@ -139,7 +139,7 @@ export class WardrobeMenu extends BaseSubscreen {
             this.currentAppearance.requiredMods.length > 0
         ) {
             this.requiredModsElement = this.createText({
-                text: `Required mods: ${this.currentAppearance.requiredMods.map((d) => `<b>${d}</b>`).join(", ")}`,
+                text: `Required mods: ${this.currentAppearance.requiredMods.map((d) => `**${d}**`).join(", ")}`,
                 x: 1400,
                 y: 810,
                 width: 525,

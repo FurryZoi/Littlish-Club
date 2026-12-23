@@ -69,7 +69,7 @@ export class SummoningRattleMenu extends BaseSubscreen {
             const line = document.createElement("div");
             line.style.cssText = "display: flex; align-items: center; justify-content: space-between; column-gap: 1vw; width: 100%; margin-top: 1vw;";
             this.createText({
-                text: `<b>${f.MemberName} (${f.MemberNumber})</b>`,
+                text: `**${f.MemberName} (${f.MemberNumber})**`,
                 parent: line
             });
             this.createButton({
