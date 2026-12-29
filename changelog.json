@@ -15,7 +15,10 @@
         "sha": "0b44753e36ffecbd42f29317bcfd2d9547cdfdf8",
         "author": "Zoi",
         "date": "2026-12-23T21:40:15Z",
-        "tags": ["chore", "fix"],
+        "tags": [
+          "chore",
+          "fix"
+        ],
         "commit_url": "https://github.com/FurryZoi/Littlish-Club/commit/0b44753e36ffecbd42f29317bcfd2d9547cdfdf8"
       },
       {
@@ -23,7 +26,9 @@
         "sha": "f10275b79e5e0e396e0ed0d60ebb20d0acb3c6dd",
         "author": "Zoi",
         "date": "2026-12-23T22:02:13Z",
-        "tags": ["fix"],
+        "tags": [
+          "fix"
+        ],
         "commit_url": "https://github.com/FurryZoi/Littlish-Club/commit/f10275b79e5e0e396e0ed0d60ebb20d0acb3c6dd"
       },
       {
@@ -33,6 +38,52 @@
         "date": "2026-12-23T22:03:30Z",
         "tags": [],
         "commit_url": "https://github.com/FurryZoi/Littlish-Club/commit/176592c7ea1794e20061722f093e86418ec49783"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-29T06:21:05.762Z",
+    "version": "1.2.7",
+    "contributors": [
+      {
+        "name": "Zoi",
+        "avatar_url": "https://avatars.githubusercontent.com/u/170041826?v=4",
+        "is_owner": true
+      }
+    ],
+    "changes": [
+      {
+        "message": "Fix cyber diaper settings subscreen not opening",
+        "note": "Thanks to Erin",
+        "sha": "9b3106f59d2956e37593b59a7e348435f64f5e61",
+        "author": "Zoi",
+        "date": "2026-12-29T04:46:59Z",
+        "tags": ["fix"],
+        "commit_url": "https://github.com/FurryZoi/Littlish-Club/commit/9b3106f59d2956e37593b59a7e348435f64f5e61"
+      },
+      {
+        "message": "Fix position of character in littlish wardrobe subscreen",
+        "sha": "3c3157e7831319832dfcb8ebfd0fa93c2b07f61d",
+        "author": "Zoi",
+        "date": "2026-12-29T05:57:37Z",
+        "tags": ["fix"],
+        "commit_url": "https://github.com/FurryZoi/Littlish-Club/commit/3c3157e7831319832dfcb8ebfd0fa93c2b07f61d"
+      },
+      {
+        "message": "Delete \"Disable reset settings button\" rule",
+        "sha": "8b6489e802746d0edeec9d73facae3ba23dff83b",
+        "author": "Zoi",
+        "date": "2026-12-29T06:03:29Z",
+        "tags": [],
+        "commit_url": "https://github.com/FurryZoi/Littlish-Club/commit/8b6489e802746d0edeec9d73facae3ba23dff83b"
+      },
+      {
+        "message": "Add player picker for caregivers input",
+        "sha": "e70d0d56fa5cbee354ea4321103a3c4143bca111",
+        "author": "Zoi",
+        "date": "2026-12-29T06:08:11Z",
+        "tags": ["feature"],
+        "commit_url": "https://github.com/FurryZoi/Littlish-Club/commit/e70d0d56fa5cbee354ea4321103a3c4143bca111"
       }
     ]
   }
