@@ -46,7 +46,6 @@ export class GlobalMenu extends BaseSubscreen {
                 width: 500,
                 height: 110,
                 icon: "Icons/ServiceBell.png",
-                isDisabled: () => isRuleActive(Player, RuleId.DISABLE_RESET_SETTINGS_BUTTON),
                 onClick: () => {
                     this.setSubscreen(
                         new OneButtonMenu({

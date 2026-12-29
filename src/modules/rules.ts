@@ -73,11 +73,9 @@ export const rulesList: Rule[] = [
     // {
     //     id: 1008,
     // },
-    {
-        id: 1009,
-        name: "Disable reset settings button",
-        description: "Disables button to reset mod settings"
-    },
+    // {
+    //     id: 1009,
+    // },
     {
         id: 1010,
         name: "Pacifier-checkboxes",
@@ -277,7 +275,6 @@ export enum RuleId {
     WALK_LIKE_BABY = 1005,
     CANT_GO_SHOP_ALONE = 1006,
     FALL_SLEEP_AFTER_MILK_BOTTLE = 1007,
-    DISABLE_RESET_SETTINGS_BUTTON = 1009,
     PACIFIER_CHECKBOXES = 1010,
     CONTROL_NICKNAME = 1011,
     PREVENT_USING_BONDAGE_ON_OTHER = 1012,
