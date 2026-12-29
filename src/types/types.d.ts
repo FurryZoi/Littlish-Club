@@ -9,3 +9,5 @@ interface Window {
     }
     LITTLISH_CLUB: LITTLISH_CLUB_API
 }
+
+declare const IS_DEV: boolean;

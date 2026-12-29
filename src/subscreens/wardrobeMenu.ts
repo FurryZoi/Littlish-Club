@@ -1,15 +1,14 @@
 import { serverAppearanceBundleToAppearance } from "zois-core/wardrobe";
 import { BaseSubscreen } from "zois-core/ui";
-import { CANVAS_BABIES_APPEARANCES } from "@/constants";
 import { getRandomNumber } from "zois-core";
 import { AccessRight, hasAccessRightTo } from "@/modules/access";
 import { AboutWardrobeMenu } from "./introductions/aboutWardrobeMenu";
-import { MainMenu } from "./mainMenu";
 import { importAppearance, IncludeType } from "zois-core/wardrobe";
+import littlishWardrobe from "@/littlishWardrobe.json";
 
 export class WardrobeMenu extends BaseSubscreen {
     private canvasCharacter!: Character;
-    private currentAppearance = CANVAS_BABIES_APPEARANCES[getRandomNumber(0, CANVAS_BABIES_APPEARANCES.length - 1)];
+    private currentOutfit = littlishWardrobe[getRandomNumber(0, littlishWardrobe.length - 1)];
     private includeTypes: IncludeType[] = ["Binds", "Cosplay", "Collar", "Locks"];
     private requiredModsElement!: HTMLParagraphElement;
     private creatorNameElement!: HTMLParagraphElement;
@@ -19,18 +18,18 @@ export class WardrobeMenu extends BaseSubscreen {
         return "Littlish Wardrobe";
     }
 
-    constructor(currentAppearance?: {
+    constructor(currentOutfit?: {
         name: string
         creator: string
         bundle: string
         requiredMods?: string[]
     }) {
         super();
-        if (currentAppearance) this.currentAppearance = currentAppearance;
+        if (currentOutfit) this.currentOutfit = currentOutfit;
     }
 
     protected onRun() {
-        DrawCharacter(this.canvasCharacter, 1000, 100, 0.8, false);
+        DrawCharacter(this.canvasCharacter, 1000, 150, 0.8, false);
     }
 
     protected onLoad() {
@@ -41,14 +40,14 @@ export class WardrobeMenu extends BaseSubscreen {
             x: 1815,
             y: 175,
             onClick: () => {
-                this.setSubscreen(new AboutWardrobeMenu(this.currentAppearance));
+                this.setSubscreen(new AboutWardrobeMenu(this.currentOutfit));
             }
         });
 
         this.canvasCharacter = CharacterCreate(Player.AssetFamily, CharacterType.NPC, "LC_CanvasCharacter");
 
         this.creatorNameElement = this.createText({
-            text: `**Creator:** ${this.currentAppearance.creator}`,
+            text: `**Creator:** ${this.currentOutfit.creator}`,
             x: 1400,
             y: 225,
             width: 425
@@ -96,14 +95,14 @@ export class WardrobeMenu extends BaseSubscreen {
         scrollView.style.alignItems = "center";
         scrollView.style.rowGap = "1vw";
 
-        CANVAS_BABIES_APPEARANCES.forEach((a) => {
+        littlishWardrobe.forEach((a) => {
             const btn = this.createButton({
                 text: a.name,
                 padding: 2.5,
                 icon: "Icons/Rectangle/Dress.png",
                 parent: scrollView,
                 onClick: () => {
-                    this.currentAppearance = a;
+                    this.currentOutfit = a;
                     this.refresh();
                 }
             });
@@ -135,11 +134,11 @@ export class WardrobeMenu extends BaseSubscreen {
 
     private loadRequiredModsWarning() {
         if (
-            Array.isArray(this.currentAppearance.requiredMods) &&
-            this.currentAppearance.requiredMods.length > 0
+            Array.isArray(this.currentOutfit.requiredMods) &&
+            this.currentOutfit.requiredMods.length > 0
         ) {
             this.requiredModsElement = this.createText({
-                text: `Required mods: ${this.currentAppearance.requiredMods.map((d) => `**${d}**`).join(", ")}`,
+                text: `Required mods: ${this.currentOutfit.requiredMods.map((d) => `**${d}**`).join(", ")}`,
                 x: 1400,
                 y: 810,
                 width: 525,
@@ -154,7 +153,7 @@ export class WardrobeMenu extends BaseSubscreen {
         const appearanceBundle = serverAppearanceBundleToAppearance(
             InformationSheetSelection.AssetFamily,
             JSON.parse(
-                LZString.decompressFromBase64(this.currentAppearance.bundle) ?? "[]"
+                LZString.decompressFromBase64(this.currentOutfit.bundle) ?? "[]"
             )
         );
         ServerAppearanceLoadFromBundle(
@@ -162,7 +161,7 @@ export class WardrobeMenu extends BaseSubscreen {
             ServerAppearanceBundle(InformationSheetSelection.Appearance)
         );
         importAppearance(this.canvasCharacter, appearanceBundle, this.includeTypes, InformationSheetSelection, this.isViewingMode);
-        this.creatorNameElement.innerHTML = `<b>Creator:</b> ${this.currentAppearance.creator}`;
+        this.creatorNameElement.innerHTML = `<b>Creator:</b> ${this.currentOutfit.creator}`;
         if (typeof this.requiredModsElement !== "undefined") this.requiredModsElement.remove();
         this.loadRequiredModsWarning();
     }

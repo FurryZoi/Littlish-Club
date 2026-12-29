@@ -1,4 +1,4 @@
-import { CANVAS_BABIES_APPEARANCES, DISCORD_SERVER_INVITE_LINK, MOD_NAME, MY_APPEARANCE_BUNDLE } from "@/constants";
+import { DISCORD_SERVER_INVITE_LINK, MOD_NAME, MY_APPEARANCE_BUNDLE } from "@/constants";
 import { version } from "@/../package.json";
 import { BaseSubscreen, cssVar } from "zois-core/ui";
 import { GlobalMenu } from "./globalMenu";
@@ -22,6 +22,8 @@ import { SummoningRattleMenu } from "./summoningRattleMenu";
 import { findModByName } from "zois-core/patching";
 import { StyleModule } from "zois-core/shard-modules";
 import { showChangelogModal } from "zois-core/changelogs";
+import littlishWardrobe from "@/littlishWardrobe.json";
+
 
 export class MainMenu extends BaseSubscreen {
     private canvasCharacter!: Character;
@@ -31,7 +33,7 @@ export class MainMenu extends BaseSubscreen {
 
     public static createCharacters() {
         MainMenu.characters = [];
-        for (const outfit of CANVAS_BABIES_APPEARANCES) {
+        for (const outfit of littlishWardrobe) {
             const canvasCharacter = CharacterCreate(Player.AssetFamily, CharacterType.NPC, "LC_CanvasCharacter");
             const babyBundle = LZString.decompressFromBase64(outfit.bundle);
             if (!babyBundle) continue;
