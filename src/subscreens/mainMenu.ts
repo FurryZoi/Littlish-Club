@@ -187,7 +187,7 @@ export class MainMenu extends BaseSubscreen {
                 variant: "playful",
                 onClick: () => {
                     const storage = selection.IsPlayer() ? modStorage : selection.LITTLISH_CLUB;
-                    if (m.name === "Cyber Diaper" && storage?.cyberDiaper) {
+                    if (m instanceof CyberDiaperMenu && storage?.cyberDiaper) {
                         this.setSubscreen(new CyberDiaperSettingsMenu());
                     } else this.setSubscreen(m);
                 }

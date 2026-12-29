@@ -49,6 +49,7 @@ export class CyberDiaperMenu extends BaseSubscreen {
                     model: CyberDiaperModel.BULKY_DIAPER
                 };
                 syncStorage();
+                this.setPreviousSubscreen();
                 this.setSubscreen(new CyberDiaperSettingsMenu());
             }
         });
