@@ -37,6 +37,7 @@ export class FamilyMenu extends BaseSubscreen {
             y: 200,
             width: 850,
             height: 600,
+            playerPicker: true,
             numbersOnly: true,
             isDisabled: () => InformationSheetSelection !== null && !hasAccessRightTo(Player, InformationSheetSelection, AccessRight.CHANGE_CAREGIVERS_LIST),
             onChange: (value) => {
